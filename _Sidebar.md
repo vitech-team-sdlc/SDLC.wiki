@@ -7,10 +7,9 @@
 [Test (Test case)](https://github.com/vitech-team/SDLC/wiki/Test-(Test-case))
 
 
+[Small test](https://github.com/vitech-team/SDLC/wiki/Small-test)
 
-1.[Small test](https://github.com/vitech-team/SDLC/wiki/Small-test)
+[Medium test](https://github.com/vitech-team/SDLC/wiki/Medium-test)
 
-2.[Medium test](https://github.com/vitech-team/SDLC/wiki/Medium-test)
-
-3.[Large test](https://github.com/vitech-team/SDLC/wiki/Large-test)
+[Large test](https://github.com/vitech-team/SDLC/wiki/Large-test)
 ***
