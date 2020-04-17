@@ -4,3 +4,5 @@
  Let’s have a look at the trunk-based development workflow.
 
 ![Diagram](https://github.com/vitech-team/SDLC/wiki/Diagram/Trunk_Based_Development.svg)
+
+More info you can get [here](https://trunkbaseddevelopment.com/)
