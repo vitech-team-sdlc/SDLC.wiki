@@ -3,3 +3,5 @@
 Later in the development cycle, [TEs](https://github.com/vitech-team/SDLC/wiki/Test-(Test-case)) can execute medium tests either manually (in the event the test is difficult or prohibitively costly to automate) or with automation. 
 
 The question a medium test answer is, **"Does a set of near neighbor functions interoperate with each other the way they are supposed to?"**.
+
+**Everything that runs less than 10 minutes is a Medium or Small test.**
