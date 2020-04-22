@@ -1,1 +1,1 @@
-A **Systems Development Life Cycle** ([SDLC](https://github.com/vitech-team/SDLC/wiki/SDLC)) is a collection of processes, methods, and tools used by various roles to develop an information system, including requirements, validation, training, and user ownership through investigation, analysis, design, implementation, and maintenance.
+This repository is the result of the joint work of engineers and managers of VItech. It combines modern approaches and effective software development practices to create a reliable, flexible, and convenient SDLC.
