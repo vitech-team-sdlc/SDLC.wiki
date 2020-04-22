@@ -3,3 +3,5 @@
 They are most likely written by an [SWE](https://github.com/vitech-team/SDLC/wiki/Glossary), less often by a [SWE](https://github.com/vitech-team/SDLC/wiki/Glossary), and hardly ever by [TEs](https://github.com/vitech-team/SDLC/wiki/Glossary). Small tests usually require mocks and faked environments to run. (Mocks and fakes are stubs—substitutes for actual functions—that act as placeholders for dependencies that might not exist, are too buggy to be reliable, or too difficult to emulate error conditions.) [TEs](https://github.com/vitech-team/SDLC/wiki/Glossary) rarely write small tests but might run them when they are trying to diagnose a particular failure. 
 
 The question a small test attempts to answer is, **"Does this code do what it is supposed to do?"**.
+
+**Everything that runs less than 10 minutes is a Medium or Small test.**
