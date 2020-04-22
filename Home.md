@@ -1,1 +1,1 @@
-Welcome to the SDLC wiki!
+A **Systems Development Life Cycle** (SDLC) is a collection of processes, methods, and tools used by various roles to develop an information system, including requirements, validation, training, and user ownership through investigation, analysis, design, implementation, and maintenance.
