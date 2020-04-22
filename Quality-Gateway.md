@@ -18,6 +18,6 @@ Small and medium tests should be run locally by engineers.
 
 Under certain conditions (the stage lasts more\less than 10 minutes), the test can change the classification from **medium** tests to **large** ones.
 
-Position of Quality Gates you can check at the [SDLC](https://github.com/vitech-team/SDLC/wiki) page
+Position of Quality Gates you can check at the [SDLC](https://github.com/vitech-team/SDLC/wiki/SDLC) page
 
 
