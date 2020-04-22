@@ -4,4 +4,4 @@ There is some concern with the overall integration of the features, but large te
 
 The question a large test attempts to answer is, **“Does the product operate the way a user would expect and produce the desired results?”**.
 
-**Everything that runs more than 10 minutes is a large test. **
+**Everything that runs more than 10 minutes is a large test.**
