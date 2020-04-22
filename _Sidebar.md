@@ -13,3 +13,4 @@
 
 [Large test](https://github.com/vitech-team/SDLC/wiki/Large-test)
 ***
+[Glossary](https://github.com/vitech-team/SDLC/wiki/Glossary)
