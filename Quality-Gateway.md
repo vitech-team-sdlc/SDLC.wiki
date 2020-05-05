@@ -7,7 +7,7 @@ Quality Gates:
 2. Code Compilation _(Local)_.
 3. [Small test](https://github.com/vitech-team/SDLC/wiki/Small-test) _(Local)_.
 4. Static analysis _(Local)_.
-5. [Medium test](https://github.com/vitech-team/SDLC/wiki/Medium-test) _(Local)_. _*Optional if acceptable by 10 minutes rule_
+5. [Medium test](https://github.com/vitech-team/SDLC/wiki/Medium-test) _(Local)_. 
 6. Code Compilation _(Remote)_.
 7. Static analysis _(Remote)_.
 8. [Medium test](https://github.com/vitech-team/SDLC/wiki/Medium-test) _(Remote)_. _*Optional if acceptable by 10 minutes rule_
