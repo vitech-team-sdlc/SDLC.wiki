@@ -9,8 +9,9 @@ Quality Gates:
 4. Static analysis _(Local)_.
 5. [Medium test](https://github.com/vitech-team/SDLC/wiki/Medium-test) _(Local)_. _*Optional if acceptable by 10 minutes rule_
 6. Code Compilation _(Remote)_.
-7. [Medium test](https://github.com/vitech-team/SDLC/wiki/Medium-test) _(Remote)_. _*Optional if acceptable by 10 minutes rule_
-8. [Large test](https://github.com/vitech-team/SDLC/wiki/Large-test) _(Remote)_.
+7. Static analysis _(Remote)_.
+8. [Medium test](https://github.com/vitech-team/SDLC/wiki/Medium-test) _(Remote)_. _*Optional if acceptable by 10 minutes rule_
+9. [Large test](https://github.com/vitech-team/SDLC/wiki/Large-test) _(Remote)_.
 
 The main part of Quality gates is located at the local level, so as not to create artificial obstacles to the work of engineers.
 
