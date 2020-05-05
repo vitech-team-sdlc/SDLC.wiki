@@ -2,5 +2,5 @@ The **test case** is a specification of the inputs, execution conditions, testin
 
 Google practices the language of the small, medium, and large tests, featuring scope over form, instead of marking between code, integration, and system testing. According to the book [How Google Tests Software](https://www.amazon.com/Google-Tests-Software-James-Whittaker/dp/0321803027), we define three types of test
 1. [Small test](https://github.com/vitech-team/SDLC/wiki/Small-test) covers a single unit of code in a completely faked environment. **(Unit test)**.
-2. [Medium test](https://github.com/vitech-team/SDLC/wiki/Medium-test) covers multiple and interacting units of code in a faked or real environment. **(Integration/capability test)**.
-3. [Large test](https://github.com/vitech-team/SDLC/wiki/Large-test) covers any number of units of code in the actual production environment with real and not faked resources. **(E2E, Smoke, Sanity, Functional, NFR tests)**
+2. [Medium test](https://github.com/vitech-team/SDLC/wiki/Medium-test) covers multiple and interacting units of code in a faked environment. **(Integration/capability test)**.
+3. [Large test](https://github.com/vitech-team/SDLC/wiki/Large-test) covers any number of units of code in the real integrated environment close to production one with real and not faked resources. **(E2E, Smoke, Sanity, Functional, NFR tests)**
