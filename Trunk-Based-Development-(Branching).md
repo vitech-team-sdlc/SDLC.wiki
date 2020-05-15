@@ -5,6 +5,9 @@
 
 ![Diagram](https://github.com/vitech-team/SDLC/wiki/Diagram/Trunk_Based_Development.svg)
 
+
+Typically we use  **Scaled Trunk-Based Development**
+
 **Best Practices**
 * Only fast forward merges to the trunk.
 * Disallow pushing to the trunk.
