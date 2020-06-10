@@ -1,7 +1,18 @@
-**Large tests** cover three or more features and represent actual user scenarios, use authentic user data sources, and can take hours or even longer to run.
+**Large tests** are running over component(s) deployed to environment by the same **Continuous Deployment** pipeline that deploys to production. 
 
-There is some concern with the overall integration of the features, but large tests tend to be more results-driven, checking that the software satisfies user needs. All three roles are involved in writing large tests and everything from automation to exploratory testing can be the vehicle to accomplish them. End-to-end scenarios that operate on the complete product or service are large tests. 
+**Large Tests** can be reflected by following test suites:
+* End-To-End
+* Functional
+* Load/Stress/Performance (NFR gates)  
+* Security
+* Smoke/Sanity
+* any other ones which are running over deployed components
 
-The question a large test attempts to answer is, **“Does the product operate the way a user would expect and produce the desired results?”**.
+The question a large test attempts to answer is, **“Does the product operate the way a user would expect (from functional and non-functional requirements perspective) and produce the desired results?”**.
 
-**Everything that runs more than 10 minutes is a large test.**
+Large Tests tend to be much slower than medium tests, they rely on a full PROD-like deployment up and running alongside real (not stubbed/mocked) infrastructure services. 
+
+Possible phases/places where **Large Tests** can be running :
+* Pull Requests checks (in case if they are relatively fast and overall PR time doesn't go beyond ~15mins)
+* Functional Test Suite during in **Continuous Deployment** pipeline (after-deployment step). If their run takes too long -- it's expected to have separate **Smoke/Sanity test suite** extracted for that purpose
+* NFRs gate in **Continuous Deployment** pipeline. It's expected that desired/existed application benchmarks have been already collected by performance tests and put as a NFR's thresholds/gates. Metrics collected during NFR gate tests to be trended in time. 
