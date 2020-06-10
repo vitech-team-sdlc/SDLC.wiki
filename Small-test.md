@@ -4,4 +4,4 @@ They are most likely written by an [SWE](https://github.com/vitech-team/SDLC/wik
 
 The question a small test attempts to answer is, **"Does this code do what it is supposed to do?"**.
 
-**Everything that runs less than 10 minutes is a Medium or Small test.**
+**Every test that doesn't require dependency on external resources (file system, database, network, wiremocks, another OS process) is a small one.**
