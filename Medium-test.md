@@ -4,8 +4,8 @@ Later in the development cycle, [TEs](https://github.com/vitech-team/SDLC/wiki/T
 
 The question a medium test answer is, **"Does a set of near neighbor functions interoperate with each other the way they are supposed to?"**.
 
-For a specific function under test, neighbor function could be : another component, module, network interface, file system, database, message broker, storage, etc. It's expected for medium test to rely on external process to one where test is running. Good example of external process is docker one, what can be utilized by [testcontainers](https://www.testcontainers.org/) framework.
+For a specific function under test, neighbor function could be : **another component, module, network interface, file system, database, message broker, storage, etc**. In majority of cases medium tests rely on external process running on the same host/VM/container. Good example of external process is docker service running on the same host/VM with test-runner process, what can be utilized by [testcontainers](https://www.testcontainers.org/) framework.
 
-_Medium Tests must be located in project apart from Small Tests. They are to be running during integration-test build phase in Continuous Integration pipeline. Test Coverage tools should have separate reports for Medium Tests._
+_Medium Tests must be separated from Small Tests in a project structure. They are to be running during integration-test build phase in **Continuous Integration** pipeline. Test Coverage tools should have separate reports for Medium Tests._
 
 **It's expected that medium tests shouldn't run longer than 5-10 minutes. Majority of time is usually spent on a dependent processes start, but once they are running - tests should complete fast.**
