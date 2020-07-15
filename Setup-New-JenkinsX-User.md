@@ -3,7 +3,7 @@ This document describes how to connect new user to existing K8S and JenkinsX clu
 ### Prerequisites
 * AWS username / password to `vitech-nick` account
 * AWS access key / secret key to connect using CLI
-* installed `aws`, `kubectl`, `jh` CLI locally
+* installed `aws`, `kubectl`, `jx` CLI locally
 
 ### Setup AWS connection
 
