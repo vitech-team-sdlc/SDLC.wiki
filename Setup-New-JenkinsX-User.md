@@ -1,5 +1,6 @@
 This document describes how to connect new user to existing K8S and JenkinsX cluster on AWS and Google Cloud.
-# AWS
+# Setup cluster connection
+## AWS
 ### Prerequisites
 * AWS username / password to `vitech-nick` account
 * AWS access key / secret key to connect using CLI
@@ -50,7 +51,7 @@ Add AWS EKS cluster to local K8S configuration
 Test connection to K8S cluster
 
 `kubectl get svc`
-# Google Cloud
+## Google Cloud
 ### Login into Google Cloud
 Run `gcloud auth login` command and in opened browser window make authentication into google account with access to desired cluster
 ### Add cluster
